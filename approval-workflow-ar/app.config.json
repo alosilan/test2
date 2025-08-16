@@ -1,0 +1,11 @@
+{
+  "features": {
+    "supervisor_can_create_txn": true,
+    "allow_revise_rejected_to_draft": true
+  },
+  "ui": {
+    "rtl": true,
+    "date_format": "YYYY-MM-DD",
+    "currency": "SAR"
+  }
+}
